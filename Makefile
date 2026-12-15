@@ -6,7 +6,7 @@ REPO            ?= cluster-manager
 DISTRIBUTION    ?= none
 export DISTRIBUTION
 
-RELEASE         ?= 2202
+RELEASE         ?= 26
 ESL_ERLANG_VERSION ?= none
 PKG_REVISION    ?= $(shell git describe --tags --always)
 PKG_VERSION     ?= $(shell git describe --tags --always | tr - .)
