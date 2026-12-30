@@ -1,6 +1,10 @@
-# Release notes for project cluster-manager
+Release notes for project cluster-manager
+=========================================
 
-## CHANGELOG
+CHANGELOG
+---------
+
+### 26.0-beta.1
 
 ### 25.2
 
