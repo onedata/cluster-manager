@@ -11,7 +11,7 @@
 %%%-------------------------------------------------------------------
 {application, cluster_manager, [
     {description, "Application starts central manager of oneprovider cluster"},
-    {vsn, "25.2"},
+    {vsn, "26.0-beta.1"},
     {registered, [cluster_manager_sup]},
     {applications, [
         kernel,
